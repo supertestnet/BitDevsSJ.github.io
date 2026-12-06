@@ -32,7 +32,20 @@ title: Home
   </div>
 </div>
 
-<div class="Home-posts">
+<div class="Home-posts Sponsors">
   <h2 class="Home-posts-title">Special thanks</h2>
-  <img src="https://sanjuanbitdevs.org/assets/pics/2026-06-30-second-gate.png" style="width: 100%; max-width: 300px; vertical-align: middle;"> <img src="https://sanjuanbitdevs.org/assets/pics/2026-06-30-nakamoto.png" style="width: 100%; max-width: 300px; vertical-align: middle; display: none;"> <img src="https://sanjuanbitdevs.org/assets/pics/2026-06-30-velas-commerce.png" style="width: 100%; max-width: 300px; vertical-align: middle;"> <img src="https://sanjuanbitdevs.org/assets/pics/2026-06-30-bitdevs-sj-logo.png" style="width: 100%; max-width: 300px; vertical-align: middle;">
+  <div class="Sponsors-title">
+    {% for s in site.data.sponsors %}{% if s.tier == "title" %}
+      {% include sponsor.html sponsor=s %}
+    {% endif %}{% endfor %}
+  </div>
+  <h3 class="Sponsors-subtitle">Community Partners</h3>
+  <div class="Sponsors-grid">
+    {% for s in site.data.sponsors %}{% if s.tier != "title" %}
+      {% include sponsor.html sponsor=s %}
+    {% endif %}{% endfor %}
+  </div>
+  <div class="Sponsors-mark">
+    <img src="/assets/pics/bitdevs-sj-mark.png" alt="San Juan BitDevs">
+  </div>
 </div>

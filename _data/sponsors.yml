@@ -1,0 +1,25 @@
+# Special Thanks section on the homepage.
+# - tier: "title" gets the featured card; "partner" goes in the Community Partners grid.
+# - logo: tightly-cropped PNG/SVG (no extra padding). Blank = show the name as text.
+# - url: optional link.
+
+- name: Second Gate Advisory
+  tier: title
+  role: Sponsor
+  logo: /assets/pics/sponsors/second-gate.png
+  url:
+
+- name: Ralf's Game Club
+  tier: partner
+  logo: /assets/pics/sponsors/ralfs-game-club.png
+  url:
+
+- name: Velas Commerce
+  tier: partner
+  logo: /assets/pics/sponsors/velas-commerce.png
+  url:
+
+- name: HXCO
+  tier: partner
+  logo: /assets/pics/sponsors/hxco.png
+  url:

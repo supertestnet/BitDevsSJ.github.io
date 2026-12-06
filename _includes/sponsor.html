@@ -1,0 +1,11 @@
+{% assign s = include.sponsor %}
+{% if s.url %}<a class="Sponsor Sponsor--{{ s.tier }}" href="{{ s.url }}" target="_blank" rel="noopener" title="{{ s.name }}">{% else %}<div class="Sponsor Sponsor--{{ s.tier }}" title="{{ s.name }}">{% endif %}
+  {% if s.role %}<span class="Sponsor-role">{{ s.role }}</span>{% endif %}
+  <span class="Sponsor-logo">
+    {% if s.logo %}
+      <img src="{{ s.logo }}" alt="{{ s.name }}" loading="lazy">
+    {% else %}
+      <span class="Sponsor-wordmark">{{ s.name }}</span>
+    {% endif %}
+  </span>
+{% if s.url %}</a>{% else %}</div>{% endif %}
